@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#home" class="logo">♛ Nexora</a>
+
+        <div class="links" id="navLinks">
+            <a href="#home">Главная</a>
+            <a href="#about">О проекте</a>
+            <a href="#features">Возможности</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contact">Контакты</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="themeBtn">☾</button>
+            <button id="menuBtn">☰</button>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="container">
+        <div class="eyebrow">ТВОЁ НОВОЕ ПРОСТРАНСТВО</div>
+        <h1>Добро пожаловать<br>на <span>Nexora!</span></h1>
+        <p>Современный сайт с красивым дизайном, интересными возможностями и атмосферой будущего.</p>
+        <a href="#about" class="btn">Узнать больше →</a>
+    </div>
+</section>
+<main class="container">
+
+    <section class="features">
+        <div class="feature reveal">
+            <h2>ϟ</h2>
+            <h3>Быстро</h3>
+            <p>Лёгкий и отзывчивый интерфейс.</p>
+        </div>
+
+        <div class="feature reveal">
+            <h2>⬟</h2>
+            <h3>Удобно</h3>
+            <p>Всё важное находится под рукой.</p>
+        </div>
+
+        <div class="feature reveal">
+            <h2>✦</h2>
+            <h3>Стильно</h3>
+            <p>Современный дизайн и эффекты.</p>
+        </div>
+
+        <div class="feature reveal">
+            <h2>♡</h2>
+            <h3>Бесплатно</h3>
+            <p>Без регистрации и пароля.</p>
+        </div>
+    </section>
+
+    <section class="section about" id="about">
+        <div class="reveal">
+            <h2>О проекте</h2>
+            <div class="underline"></div>
+            <p>Nexora — это цифровое пространство, созданное для вдохновения.</p>
+            <p>Здесь сочетаются технологии, минимализм и приятная атмосфера.</p>
+            <a href="#features" class="btn">Наши возможности</a>
+        </div>
+
+        <div class="scene reveal"></div>
+    </section>
+
+    <section class="section" id="features">
+	<h2>Возможности</h2>
+        <div class="underline"></div>
+
+        <div class="cards">
+            <div class="card reveal">
+                <h2>◉</h2>
+                <h3>Простой интерфейс</h3>
+                <p>Понятная навигация и аккуратные блоки.</p>
+            </div>
+
+            <div class="card reveal">
+                <h2>☼</h2>
+                <h3>Две темы</h3>
+                <p>Переключай тёмный и светлый режим.</p>
+            </div>
+
+            <div class="card reveal">
+                <h2>▣</h2>
+                <h3>Любое устройство</h3>
+                <p>Сайт адаптирован под телефон и компьютер.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="gallery">
+        <h2>Галерея</h2>
+        <div class="underline"></div>
+
+        <div class="gallery">
+            <div class="gallery-item">Ночной город</div>
+            <div class="gallery-item">Неоновые огни</div>
+            <div class="gallery-item">Новая энергия</div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contact-box reveal">
+            <h2>Есть идея?</h2>
+            <p>Nexora — пространство для новых идей.</p>
+            <a href="#home" class="btn">Вернуться наверх ↑</a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <div>
+            <div class="logo">♛ Nexora</div>
+            <small>© 2026 Nexora. Все права защищены.</small>
+        </div>
+
+        <div>
+            <a href="#home">Главная</a> ·
+            <a href="#about">О проекте</a> ·
+            <a href="#contact">Контакты</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
